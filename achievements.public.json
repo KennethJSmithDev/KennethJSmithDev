@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-07",
+  "sourcePolicy": "PUBLIC_EVIDENCE_ONLY",
+  "achievements": [
+    {
+      "id": "intersystems-2026-codeforger",
+      "title": "Master Codeforger",
+      "category": "recognition",
+      "description": "Top 5% of the InterSystems Codeforgers guild; 5 published applications and 13 releases in the 2026 recap.",
+      "evidenceUrl": "https://community.intersystems.com/user/650745/recap/2026",
+      "capturedAt": "2026-12-07",
+      "verification": "owner-supplied recap screenshot"
+    },
+    {
+      "id": "global-masters-2026-12-07",
+      "title": "InterSystems Global Masters",
+      "category": "ranking",
+      "description": "#181 global; #24 U.S. leaderboard; 52,590 lifetime points. Dated ranking snapshot, not live.",
+      "evidenceUrl": "https://globalmasters.intersystems.com/",
+      "capturedAt": "2026-12-07",
+      "verification": "owner-supplied screenshot; direct static source link only"
+    }
+  ]
+}
