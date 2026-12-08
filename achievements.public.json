@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "updated": "2026-12-07",
   "sourcePolicy": "PUBLIC_EVIDENCE_ONLY",
   "achievements": [
@@ -47,6 +47,26 @@
       "evidenceUrl": "https://community.intersystems.com/post/technology-bonus-results-intersystems-programming-contest-ai-agents-interoperability-workflows",
       "capturedAt": "2026-12-07",
       "verification": "official InterSystems technology-bonus table"
+    }
+  ],
+  "projects": [
+    {
+      "id": "opsdeck",
+      "title": "OpsDeck",
+      "repository": "KennethJSmithDev/OpsDeck",
+      "description": "Public InterSystems IRIS operations tooling. Release metadata is read from GitHub's public API."
+    },
+    {
+      "id": "dicom3d",
+      "title": "DICOM3D",
+      "repository": "KennethJSmithDev/DICOM3D",
+      "description": "Public research release for interactive medical-imaging visualization; not clinical software."
+    },
+    {
+      "id": "dicom3d-ai",
+      "title": "DICOM3D AI",
+      "repository": "KennethJSmithDev/DICOM3D_AI",
+      "description": "Public medical-imaging and AI research demonstration. Release maturity is described by GitHub."
     }
   ]
 }
