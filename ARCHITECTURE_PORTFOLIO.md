@@ -1,109 +1,46 @@
-# Architecture Portfolio
+# Public Architecture Portfolio
 
-This page is a public-safe view of selected systems architecture, technical strategy, and engineering work.
+A selective collection of publicly inspectable engineering work. Active private source, unpublished prototypes, confidential competition material, and unapproved implementation details are intentionally excluded.
 
-It is intentionally selective. Active R&D, unreleased implementation details, private source, competition-sensitive material, and proprietary architecture remain private unless explicitly published elsewhere.
-
-## Working pattern
-
-I usually work from ambiguity toward evidence:
+## Evidence-first workflow
 
 ```text
-Problem
-  ↓
-Current reality
-  ↓
-Constraints and ownership
-  ↓
-Capability map
-  ↓
-Candidate architectures
-  ↓
-Tradeoffs and smallest justified path
-  ↓
-Prototype / implementation boundary
-  ↓
-Validation and evidence
+Problem -> current reality -> ownership and constraints
+        -> smallest useful capability -> bounded prototype
+        -> compile/runtime/visual tests as relevant
+        -> evidence -> verified claim
 ```
 
-The goal is not to produce architecture theater. The goal is to reduce uncertainty enough that a team can make a defensible technical decision and know how to test it.
+An architecture diagram is a hypothesis until it is tested at the right boundary.
 
-## Selected work
+## Publicly inspectable case studies
 
-### OpsDeck
+### [OpsDeck](https://github.com/KennethJSmithDev/OpsDeck)
 
-**Type:** Product architecture, operational tooling, provider integration, validation
+**Focus:** InterSystems IRIS operational tooling, source-of-truth boundaries, validation, and safer observability.
 
-**Problem:** Expose useful InterSystems IRIS operational state without inventing a second source of truth or hiding provider failures behind friendly UI.
+**Evidence:** Public source and the [published safe browser demo](https://kennethjsmithdev.github.io/OpsDeck/). Check the repository's releases and tests for the precise supported baseline.
 
-**Architecture:** A thin web operations console over bounded provider adapters and authoritative IRIS APIs.
+### [DICOM3D](https://github.com/KennethJSmithDev/DICOM3D)
 
-**Key design constraints:**
-- IRIS remains authoritative.
-- Provider errors stay distinct from valid empty results.
-- Credentials are not persisted to repository files or browser storage.
-- Read paths are bounded rather than arbitrary.
-- Verification is claimed only where independently established.
+**Focus:** Research-grade medical image visualization, geometry and source-provenance preservation.
 
-**Evidence:** Public repository, live safe demo, automated tests, evaluator documentation, and qualified read-back behavior.
+**Limits:** Not a clinical diagnostic product. Installation, research maturity, and release claims must be verified against the public repository.
 
-- Repository: https://github.com/KennethJSmithDev/OpsDeck
-- Portfolio: https://kind-bush-04a42f20f.6.azurestaticapps.net/portfolio
+### [Epic Asset Manager for Windows](https://github.com/KennethJSmithDev/Epic-Asset-Manager---Windows)
 
-### Assembly
+**Focus:** Public tooling for game-development asset management. Refer to the public repository for current functionality.
 
-**Type:** Systems architecture, creator tooling, semantic composition
+## Contribution and recognition evidence
 
-Assembly is active development and its implementation remains private. The public case study is the authoritative public-facing surface for this work.
+[InterSystems Developer Community 2026 recap](https://community.intersystems.com/user/650745/recap/2026) reports Master Codeforger, Codeforgers top 5%, five published applications, and thirteen releases.
 
-- Case study: https://kind-bush-04a42f20f.6.azurestaticapps.net/assembly
+Global Masters snapshot captured December 7, 2026: #181 globally and #24 on the U.S. leaderboard. These are historical positions, **not current-rank assertions**.
 
-### Private R&D
+Competition placements are omitted until verified against official public results and attribution.
 
-Several active projects remain private because they contain unreleased architecture, experimental implementation, competition work, or material that would lose value if disclosed prematurely.
+## Work with me
 
-For those projects, the public portfolio exposes only the minimum useful evidence:
-- problem class;
-- constraints;
-- high-level architecture;
-- decisions and tradeoffs that are safe to disclose;
-- validation status;
-- what remains unverified;
-- current maturity.
+I offer bounded remote technical discovery, tooling, prototyping, validation planning, and systems integration research. I distinguish published products, research demonstrations, and incomplete experiments.
 
-Private source code and implementation-specific details are not required to demonstrate systems thinking.
-
-## Engagements
-
-I am available for bounded remote work where the difficult part is determining what should be built before committing to implementation.
-
-Typical work includes:
-- technical discovery;
-- system and solution architecture;
-- product/system decomposition;
-- feasibility studies;
-- architecture and implementation planning;
-- AI-assisted engineering workflows;
-- prototype planning;
-- technical due diligence;
-- architecture review;
-- validation strategy.
-
-A typical engagement produces a concise handoff:
-
-```text
-Objective
-→ current reality
-→ constraints
-→ architecture options
-→ tradeoffs
-→ recommended path
-→ validation criteria
-→ implementation handoff
-```
-
-## Evidence standard
-
-Public claims are intentionally conservative. Active work may be described as in development, partially reproduced, or unverified rather than presented as finished.
-
-That boundary matters more than making every project look complete.
+[Portfolio](https://kennethjsmithdev.github.io/) · [GitHub profile](https://github.com/KennethJSmithDev) · [LinkedIn](https://www.linkedin.com/in/ooopsmybaddude)
