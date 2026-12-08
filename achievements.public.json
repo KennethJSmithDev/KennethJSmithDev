@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "updated": "2026-12-07",
+  "sourcePolicy": "PUBLIC_EVIDENCE_ONLY",
+  "achievements": [
+    {
+      "id": "intersystems-2026-codeforger",
+      "title": "Master Codeforger",
+      "category": "recognition",
+      "description": "Top 5% of the InterSystems Codeforgers guild; 5 published applications and 13 releases in the 2026 recap.",
+      "evidenceUrl": "https://community.intersystems.com/user/650745/recap/2026",
+      "capturedAt": "2026-12-07",
+      "verification": "owner-supplied recap screenshot"
+    },
+    {
+      "id": "global-masters-2026-12-07",
+      "title": "InterSystems Global Masters",
+      "category": "ranking",
+      "description": "#181 global; #24 U.S. leaderboard; 52,590 lifetime points. Dated ranking snapshot, not live.",
+      "evidenceUrl": "https://globalmasters.intersystems.com/",
+      "capturedAt": "2026-12-07",
+      "verification": "owner-supplied screenshot; direct static source link only"
+    },
+    {
+      "id": "kn-aights-tech-bonus-2026",
+      "title": "KnAIghts of the Round",
+      "category": "competition",
+      "description": "26 officially recorded technology-bonus points in InterSystems' 2026 AI Agents in Interoperability Workflows programming contest. Bonus score, not final prize placement.",
+      "evidenceUrl": "https://community.intersystems.com/post/technology-bonus-results-intersystems-programming-contest-ai-agents-interoperability-workflows",
+      "capturedAt": "2026-12-07",
+      "verification": "official InterSystems technology-bonus table"
+    },
+    {
+      "id": "isaiah-tech-bonus-2026",
+      "title": "ISAIAH",
+      "category": "competition",
+      "description": "21 officially recorded technology-bonus points in the same 2026 InterSystems programming contest; not a final placement.",
+      "evidenceUrl": "https://community.intersystems.com/post/technology-bonus-results-intersystems-programming-contest-ai-agents-interoperability-workflows",
+      "capturedAt": "2026-12-07",
+      "verification": "official InterSystems technology-bonus table"
+    },
+    {
+      "id": "dicom3d-ai-tech-bonus-2026",
+      "title": "DICOM3D AI",
+      "category": "competition",
+      "description": "4 officially recorded technology-bonus points in the same 2026 InterSystems programming contest; not a final placement.",
+      "evidenceUrl": "https://community.intersystems.com/post/technology-bonus-results-intersystems-programming-contest-ai-agents-interoperability-workflows",
+      "capturedAt": "2026-12-07",
+      "verification": "official InterSystems technology-bonus table"
+    }
+  ],
+  "projects": [
+    {
+      "id": "opsdeck",
+      "title": "OpsDeck",
+      "repository": "KennethJSmithDev/OpsDeck",
+      "description": "Public InterSystems IRIS operations tooling. Release metadata is read from GitHub's public API."
+    },
+    {
+      "id": "dicom3d",
+      "title": "DICOM3D",
+      "repository": "KennethJSmithDev/DICOM3D",
+      "description": "Public research release for interactive medical-imaging visualization; not clinical software."
+    },
+    {
+      "id": "dicom3d-ai",
+      "title": "DICOM3D AI",
+      "repository": "KennethJSmithDev/DICOM3D_AI",
+      "description": "Public medical-imaging and AI research demonstration. Release maturity is described by GitHub."
+    }
+  ]
+}
