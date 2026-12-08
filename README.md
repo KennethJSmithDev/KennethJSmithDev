@@ -1,47 +1,42 @@
 # Kenneth J. Smith
 
-**Independent Research Engineer · Developer Tools · Systems Architecture**
+**Independent Research & Development Engineer | Developer Tools | Technical Prototyping**
 
-Hi, I'm Doc. I build developer tools, game-development pipelines, and interactive systems.
+I'm Doc, a self-taught developer and technical researcher working across developer tooling, interactive systems, medical visualization research, and AI-assisted engineering. I investigate existing capabilities, build focused prototypes, and distinguish working evidence from work in progress.
 
-A lot of my work starts with a question: what can we build with the capabilities we already have? I like digging into how something works, finding the useful pieces, and figuring out how they can work together. Then comes the important part: testing whether the idea actually holds up.
+[Portfolio](https://kennethjsmithdev.github.io/) · [LinkedIn](https://www.linkedin.com/in/ooopsmybaddude) · [Architecture portfolio](ARCHITECTURE_PORTFOLIO.md) · [InterSystems 2026 recap](https://community.intersystems.com/user/650745/recap/2026)
 
-Game development is a big part of that. It brings rendering, simulation, tools, interaction, and a little creative chaos into the same room. My interests also take me into operations software, medical visualization, and agent-assisted development. There's a lot to learn when you look beyond one stack.
+## Recognition · 2026
 
-[Website](https://kennethjsmithdev.github.io/) · [LinkedIn](https://www.linkedin.com/in/ooopsmybaddude) · [SNAFU Gaming on Fab](https://www.fab.com/sellers/SNAFU%20Gaming)
+- **Master Codeforger**, InterSystems Developer Community 2026 recap; **top 5%** of the Codeforgers guild.
+- **Five published applications and thirteen releases**, per the 2026 InterSystems recap.
+- **InterSystems Global Masters:** **#181 worldwide**, **#24 U.S. leaderboard**, **52,590 lifetime points** in the screenshot captured **December 7, 2026**. Rankings are dated, not live.
+- [View the original InterSystems Developer Community recap](https://community.intersystems.com/user/650745/recap/2026). Global Masters ranking evidence is a dated owner-provided screenshot, not a live integrated feed.
 
-## A few places to start
+## Public work to explore
 
 ### [OpsDeck](https://github.com/KennethJSmithDev/OpsDeck)
 
-An operations environment for InterSystems IRIS. The goal is to help people understand what the system is doing, what an action would change, and what evidence they have before moving forward.
-
-It has a published release and a [safe browser demo](https://kennethjsmithdev.github.io/OpsDeck/). Further development continues separately from that released baseline.
+A public InterSystems IRIS operations project focused on keeping source-of-truth APIs, visible operational state, and validation evidence connected. [Safe browser demo](https://kennethjsmithdev.github.io/OpsDeck/).
 
 ### [DICOM3D](https://github.com/KennethJSmithDev/DICOM3D)
 
-Research into turning medical imaging into interactive 3D structures without losing their identity, spatial context, or connection to the source evidence.
+Research into preserving medical-image identity and spatial context while building interactive 3D representations. The public prototype is research software, **not a clinical diagnostic tool**.
 
-The public project is an early research prototype. It isn't a clinical tool or a basis for diagnosis or treatment.
+### [DICOM3D_AI](https://github.com/KennethJSmithDev/DICOM3D_AI) · [ISAIAH](https://github.com/KennethJSmithDev/ISAIAH) · [KnAIghtsOfTheRound](https://github.com/KennethJSmithDev/KnAIghtsOfTheRound)
 
-### [Eager](https://github.com/KennethJSmithDev/Eager)
+Public research and competition projects. Their precise entry status, team contributions, and placements will be added only after official-result verification.
 
-An agent harness I'm planning around keeping intent, context, and evidence connected as work moves between tools and sessions. It's still in the planning stage; there isn't an installable release yet.
+### [Eager](https://github.com/KennethJSmithDev/Eager) · [Epic Asset Manager for Windows](https://github.com/KennethJSmithDev/Epic-Asset-Manager---Windows)
 
-## Game development and engine research
+Other public work in developer tools, agent-assisted workflows, and game-development tooling. Refer to each repository for its actual implementation and release status.
 
-I'm interested in the whole path from an idea to something you can actually interact with: assets, gameplay systems, authoring tools, rendering, and delivery.
+## Approach
 
-That includes Unreal workflows, Babylon-based prototypes, native Wasm64/WebGPU research, and modular engine design. I want useful pieces that can stand on their own and work together when the project needs them. The larger engine and export work is still in development.
+I prioritize **evidence-gated engineering**: understand what exists, identify ownership, preserve important semantics, make the smallest justified change, and test the actual result. Compile, runtime, visual output and release quality are separate verification boundaries.
 
-## How I approach the work
+## Available for
 
-I call the method behind this **EGEHAR**. In plain language: understand what exists, preserve what matters, choose the smallest useful next step, and verify the result.
+Remote technical discovery, developer tooling, prototyping, automation, integration design, evidence-backed troubleshooting, medical-visualization research tooling, and interactive-system engineering.
 
-- Study existing tools and reuse capabilities where they fit.
-- Write the missing pieces when there's a real need.
-- Keep experiments, working prototypes, and released software clearly identified.
-- Use AI agents as part of the workflow, with review and evidence behind the claims.
-- Make tools easier to understand while people are using them.
-
-The ideas can get ambitious. I try to keep the next step small enough to prove.
+Public-facing project descriptions intentionally exclude unpublished work and private sources. GitHub repository visibility does not by itself establish that a capability is shipped or production-ready.
